@@ -1,0 +1,88 @@
+body{
+    background:white
+}
+.logoarea{
+    background:white;
+    padding:10px 0;
+    text-align:center;
+}
+.logoarea h4{
+     margin:15px 0 0 15px;
+}
+.logoarea p{
+     margin:15px 0 0 15px;
+}
+.logoarea img{
+    width:20%;
+    margin-left:500px;
+}
+.menuarea{
+    background:#C1DCDC;
+    margin:45px 45px 0 45px;
+    margin-top:20px;
+    padding:80px 0;
+    border-radius:30px;
+}
+.menuarea h1{
+     margin:15px 0 0 15px;
+     display:flex;
+     margin-left:auto;
+     margin-top:-30px;
+}
+.slidearea{
+    background:white;
+    padding:40px 0;
+}
+.slidearea h2{
+    margin:5px 0 0 5px;
+}
+
+.slidearea p{
+    margin:15px 0 0 15px;
+}
+.slidearea .btn{
+    background:#C1DCDC;
+    color:black;
+    padding:10px 22px;
+    margin-top:20px;
+    margin-bottom:40px;
+    border-radius:5px ;
+    font-weight:bold;
+    font-size:14px;
+}
+.slidarea img{
+    width:100%;
+}
+.rbox img{
+    width:100%;
+}
+.boxarea{
+    background:white;
+    padding:50px 0;
+    text-align:center;
+}
+.boxarea h2{
+    margin:25px 0 0 15px;
+}
+.boxarea p{
+    margin:15px 0 0 15px;
+}
+.boxarea img{
+    width:100%;
+    margin-top:25px;
+}
+.mainarea{
+    background:blue;
+    padding:60px 0;
+    text-align:center;
+}
+.detailarea{
+    background:yellow;
+    padding:50px 0;
+    text-align:center;
+}
+.Rarea{
+    background:pink;
+    padding:40px 0;
+    text-align:center;
+}
